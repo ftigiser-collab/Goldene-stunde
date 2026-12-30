@@ -98,6 +98,7 @@ svg{display:block;flex:none}em,i{font-style:normal}
 #bat::before,#bat::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#03040c;transition:transform .32s;pointer-events:none}#bat::before{top:0;transform:translateY(-101%)}#bat::after{bottom:0;transform:translateY(101%)}#bat.cin::before,#bat.cin::after{transform:none}#hd,#goal,#tabs{transition:opacity .22s}
 #kc{position:absolute;left:0;right:0;bottom:calc(9vh + 16px);text-align:center;opacity:0;pointer-events:none;display:grid;justify-items:center;gap:2px;text-shadow:0 2px 10px #000c}#kc b{font:800 clamp(27px,7.6vw,54px)/1 "Chakra Petch",sans-serif;color:#fff}#kc span{font:700 clamp(18px,4.8vw,28px)/1.1 "Chakra Petch",sans-serif;color:#4fecff}#kc.foe span{color:#ff6a50}#kc small{font:600 15px/1.3 "Sofia Sans",sans-serif;color:#d5daf4;margin-top:3px}
 #kc.in{animation:kc 2.6s both}#kc.in b{animation:kb .5s cubic-bezier(.1,.8,.2,1) both}#kc.in span{animation:kb .5s .12s cubic-bezier(.1,.8,.2,1) both}#kc.in small{animation:kb .5s .3s both}@keyframes kc{0%{opacity:0}5%{opacity:1}88%{opacity:1}100%{opacity:0}}@keyframes kb{0%{opacity:0;transform:scaleX(1.5);letter-spacing:.35em}100%{opacity:1;transform:none;letter-spacing:0}}@media(max-height:520px) and (orientation:landscape){#kc{left:auto;right:28px;justify-items:end;text-align:right}}@media(prefers-reduced-motion:reduce){#kc.in b,#kc.in span,#kc.in small{animation:none}}#bat.cin #hd,#bat.cin #goal,#bat.cin #tabs,#bat.cin.busy #wait,#bat.cin~#toast{opacity:0}
+#weh{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,#ff1a2a00 42%,#e0101e66 78%,#a00410d0 100%)}#weh.in{animation:weh .75s ease-out}@keyframes weh{0%{opacity:calc(.9*var(--k,1))}30%{opacity:calc(.6*var(--k,1))}100%{opacity:0}}@media(prefers-reduced-motion:reduce){#weh.in{animation-duration:.3s}}
 #ban{position:fixed;left:0;right:0;top:23%;text-align:center;pointer-events:none;font:800 clamp(30px,9vw,70px)/1 "Chakra Petch",sans-serif;opacity:0;padding:9px 12px;background:linear-gradient(90deg,#080a1c00,#080a1cdd 25%,#080a1cdd 75%,#080a1c00)}#ban.in{animation:bn 1.25s both}#ban.foe{color:#ff6a50}#ban.team{color:#4fecff}
 @keyframes bn{0%{opacity:0;transform:translateX(-24px)}14%{opacity:1;transform:none}76%{opacity:1}100%{opacity:0;transform:translateX(20px)}}
 #sheet{z-index:4}#toast{z-index:5}#modal{z-index:6}
@@ -117,7 +118,7 @@ svg{display:block;flex:none}em,i{font-style:normal}
   <div id="hd"><button id="mon" aria-label="Patientenmonitor öffnen"><canvas id="ecg"></canvas><div id="vals"></div><div id="res"></div></button><button id="bMenu" class="sq" aria-label="Menü"></button></div>
   <div id="tabs"></div><button id="goal" aria-label="Auftrag anzeigen"></button>
   <div id="low"><div id="tip" class="cd" hidden></div><div id="side"><div><button id="puls" class="sq" aria-label="Puls einsetzen"></button></div><div><button id="bNext" class="sq" aria-label="Nächste Person mit Aktionspunkten"></button><button id="rotL" class="sq" aria-label="Kamera drehen"></button></div></div><div id="lz" class="cd" hidden></div><div id="card" class="cd" hidden></div><div id="crew"></div><div id="bar"><nav id="acts"></nav><button id="bEnd">Runde beenden</button></div></div>
-  <div id="kc" aria-live="polite"></div><button id="wait" aria-label="Vorspulen"></button><button id="fz" class="sq" aria-label="Fotomodus beenden"></button>
+  <div id="weh"></div><div id="kc" aria-live="polite"></div><button id="wait" aria-label="Vorspulen"></button><button id="fz" class="sq" aria-label="Fotomodus beenden"></button>
 </section>
 <div id="ban"></div>
 
@@ -161,7 +162,7 @@ svg{display:block;flex:none}em,i{font-style:normal}
 <script src="js/data.js"></script><script src="js/arsenal.js"></script><script src="js/map.js"></script><script src="js/engine.js"></script><script src="js/cases.js"></script>
 <script src="js/kana.js"></script><script src="js/gfx.js"></script><script src="js/neon.js"></script><script src="js/post.js"></script><script src="js/leute.js"></script><script src="js/waffen.js"></script>
 <script src="js/figures.js"></script><script src="js/vogel.js"></script><script src="js/requisiten.js"></script><script src="js/world.js"></script>
-<script src="js/audio.js"></script><script src="js/battle.js"></script><script src="js/ui.js"></script>
+<script src="js/klang.js"></script><script src="js/audio.js"></script><script src="js/puppe.js"></script><script src="js/wucht.js"></script><script src="js/battle.js"></script><script src="js/ui.js"></script>
 <script src="js/raeume.js"></script><script src="js/base.js"></script><script src="js/main.js"></script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => 0);</script>
 </body>

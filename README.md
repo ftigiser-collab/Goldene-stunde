@@ -14,7 +14,9 @@ Läuft ohne Installation und ohne Build-Schritt. Zum Spielen `index.html` über 
 | `js/gfx.js`, `js/neon.js`, `js/kana.js`, `js/post.js` | Materialien, Leuchtschriften, Schildschriften, Nachbearbeitung |
 | `js/leute.js`, `js/waffen.js`, `js/figures.js`, `js/vogel.js` | Figuren, Waffenmodelle, Haltungen, Fluggerät |
 | `js/requisiten.js`, `js/world.js`, `js/raeume.js`, `js/base.js` | Gegenstände, Schauplätze, Räume, Schiff |
-| `js/battle.js`, `js/ui.js`, `js/audio.js`, `js/main.js` | Darstellung im Einsatz, Bedienung, Ton, Kampagne |
+| `js/wucht.js`, `js/puppe.js` | Mündungsfeuer, Einschläge, bleibende Spuren, Sturzphysik |
+| `js/battle.js`, `js/ui.js`, `js/main.js` | Darstellung im Einsatz mit Killcam, Bedienung, Kampagne |
+| `js/audio.js`, `js/klang.js`, `ton/` | Ton: Mischung aus freien Aufnahmen, Lage der Klänge, Quellen |
 
 ## Regeltest
 
@@ -23,3 +25,5 @@ Läuft ohne Installation und ohne Build-Schritt. Zum Spielen `index.html` über 
 ## Fremdes
 
 three.js r160 (MIT). Schriften unter SIL Open Font License: Chakra Petch, Sofia Sans, Sofia Sans Condensed, Dela Gothic One, DotGothic16.
+
+Klänge: eigene Mischung aus freien Aufnahmen (CC0 und CC BY). Urheber, Lizenzen und Quellen stehen in [ton/QUELLEN.md](ton/QUELLEN.md).

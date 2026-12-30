@@ -64,7 +64,7 @@ GS.FOE = {
 };
 
 // Tarife der Kingfisher Assurance. Je höher der Beitrag, desto besser der Schutz: Plätze, Konserven, Luftunterstützung, Frist
-GS.SET = { q: 'auto', kam: 2, fast: false, snd: true, vib: true, auto: true, ask: true }; // Einstellungen der Spielerin oder des Spielers
+GS.SET = { q: 'auto', kam: 2, blut: true, fast: false, snd: true, vib: true, auto: true, ask: true }; // Einstellungen der Spielerin oder des Spielers
 GS.TAR = {
   standard: { name: 'Standard', col: '#22c7d8', seats: 4, blood: 2, bord: true, abw: 1, puls: 0, frist: 14, pay: 85, w: 2, txt: 'Volles Team, zwei Konserven, ein Abwurf. An Bord binnen 14 Runden. Munition und jede Maßnahme zahlt der Kunde extra.' },
   gold:     { name: 'Gold', col: '#ffc83a', seats: 4, blood: 3, bord: true, abw: 1, puls: 2, frist: 12, pay: 150, w: 3, txt: 'Volles Team, drei Konserven, ein Abwurf, 2 Puls zum Start. An Bord binnen 12 Runden. Munition ist eingeschlossen.' },

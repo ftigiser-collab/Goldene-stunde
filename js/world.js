@@ -41,7 +41,7 @@ W.build = function (B) {
   if (V.rain > 0) { W.rain = X.rain(Math.round(1500 * V.rain), 16); S.add(W.rain); } else W.rain = null;
   // Landeplätze
   W.lz = M.lz.map(l => { const z = X.laserZone(TS * 3, TS * 4.4); z.g.position.set(l.x * TS, 0, l.z * TS); S.add(z.g); X.mir.hide.push(z.g); return z; });
-  W.L = L; W.cx = cx; W.cz = cz; W.key = key; return S;
+  W.L = L; W.cx = cx; W.cz = cz; W.key = key; W.objs = objs; return S;
 };
 // Bodenbilder verteilen: Bild je Feld und Drehung
 const DK = { kai: [1, 2, 3, 3, 4, 4, 6, 7, 8, 9, 10, 10, 11, 14, 5], werk: [1, 2, 2, 3, 4, 4, 7, 7, 9, 11, 15, 13], markt: [1, 2, 3, 4, 5, 5, 5, 11, 12, 13, 13, 9], zug: [2, 7, 8, 15, 14, 11], halle: [13, 13, 14, 14, 15, 7, 11, 8], dach: [1, 2, 4, 5, 9, 11, 13, 13, 15] };
